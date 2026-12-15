@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>رجال الفجر | ميعاد نومي</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+
+  <body>
+    <div class="page" id="sleepPage">
+      <div class="ornaments" id="ornaments"></div>
+
+      <!-- Navbar -->
+      <header
+        class="navbar"
+        style="
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          width: 100%;
+          z-index: 9999;
+        "
+      >
+        <div class="container nav-container">
+          <a href="./index.html" class="logo">
+            <span class="logo-icon">☾</span>
+            رجال <span>الفجر</span>
+          </a>
+
+          <nav class="nav-links" id="navLinks">
+            <a href="./index.html" class="nav-link">الرئيسية</a>
+            <a href="./about.html" class="nav-link">عن المبادرة</a>
+            <a href="./spread.html" class="nav-link">انتشار المبادرة</a>
+            <a href="./virtues.html" class="nav-link">فضائل الفجر</a>
+            <a href="./tracker.html" class="nav-link">تحدي 40 يوم</a>
+
+            <div class="nav-dropdown">
+              <button
+                class="dropdown-toggle"
+                id="dropdownToggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                المزيد
+                <span class="dropdown-arrow">⌄</span>
+              </button>
+
+              <div class="dropdown-menu" id="dropdownMenu">
+                <a href="./morning-routine.html">روتين الصباح</a>
+                <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+                <a href="./sleep-calculator.html">حاسبة النوم</a>
+                <a href="./stories.html">قصص ملهمة</a>
+                <a href="./leaderboard.html">لوحة المتصدرين</a>
+                <a href="./certificate.html">الشهادات</a>
+                <a href="./faq.html">الأسئلة الشائعة</a>
+                <a href="./parents-guide.html">دليل أولياء الأمور</a>
+                <a href="./organizers-guide.html">دليل المنظمين</a>
+              </div>
+            </div>
+
+            <a href="./contact.html" class="nav-cta">
+              انضم إلينا
+              <span>←</span>
+            </a>
+          </nav>
+
+          <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </header>
+
+      <main class="container">
+        <!-- Hero -->
+        <section class="sleep-hero">
+          <h1 class="sleep-title">منظّم النوم والاستيقاظ</h1>
+          <p class="sleep-desc">
+            استعد للفجر من الليلة ونظّم نومك حتى تستيقظ بنشاط وراحة.
+          </p>
+        </section>
+
+        <!-- حاسبة النوم -->
+        <section class="card">
+          <h2>احسب وقت نومك</h2>
+
+          <div class="fields">
+            <div>
+              <label for="fajr">موعد أذان الفجر</label>
+              <input id="fajr" type="time" value="04:30" />
+            </div>
+
+            <div>
+              <label for="age">الفئة العمرية</label>
+              <select id="age">
+                <option value="child">الأطفال من 6 إلى 12 سنة</option>
+                <option value="teen">المراهقون من 13 إلى 18 سنة</option>
+                <option value="adult" selected>البالغون 19 سنة فأكثر</option>
+              </select>
+            </div>
+          </div>
+
+          <button id="calc">احسب مواعيد النوم</button>
+
+          <p class="hint">الحساب تقريبي ويخصم 15 دقيقة للاستغراق في النوم.</p>
+        </section>
+
+        <!-- نتائج الحاسبة -->
+        <section class="card result" id="result">
+          <h2>مواعيد النوم المقترحة</h2>
+
+          <p id="range">اختر الموعد المناسب لك للحصول على نوم كافٍ.</p>
+
+          <div class="times" id="times"></div>
+        </section>
+
+        <!-- النصائح -->
+        <section class="card">
+          <h2>نصائح تناسب فئتك العمرية</h2>
+          <ul class="tips" id="tips"></ul>
+        </section>
+
+        <!-- أذكار النوم -->
+        <section class="card">
+          <h2>أذكار قبل النوم</h2>
+
+          <div class="dhikr">
+            <div class="dhikr-title">دعاء النوم</div>
+            بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا.
+          </div>
+
+          <div class="dhikr">
+            <div class="dhikr-title">دعاء قبل النوم</div>
+            اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ.
+          </div>
+
+          <div class="dhikr">
+            <div class="dhikr-title">التسبيح قبل النوم</div>
+            سُبْحَانَ اللَّهِ 33 مرة، وَالْحَمْدُ لِلَّهِ 33 مرة، وَاللَّهُ
+            أَكْبَرُ 34 مرة.
+          </div>
+
+          <div class="dhikr">
+            <div class="dhikr-title">آية الكرسي</div>
+
+            اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا
+            تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا
+            فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ
+            ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا
+            يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ
+            كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا
+            ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ.
+
+            <p class="hint">سورة البقرة: 255</p>
+          </div>
+
+          <div class="dhikr">
+            <div class="dhikr-title">آخر آيتين من سورة البقرة</div>
+
+            آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ
+            وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ
+            وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا
+            سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ.
+
+            <br /><br />
+
+            لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ
+            وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ
+            نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا
+            إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا
+            وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا
+            وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى
+            الْقَوْمِ الْكَافِرِينَ.
+
+            <p class="hint">سورة البقرة: 285–286</p>
+          </div>
+        </section>
+
+        <!-- ذكر الاستيقاظ -->
+        <section class="card">
+          <h2>ذكر الاستيقاظ من النوم</h2>
+
+          <div class="dhikr">
+            الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا
+            وَإِلَيْهِ النُّشُورُ.
+          </div>
+        </section>
+
+        <!-- قائمة الاستعداد -->
+        <section class="card">
+          <h2>قائمة الاستعداد للنوم</h2>
+
+          <p class="hint">اختياراتك تُحفظ تلقائيًا على هذا الجهاز.</p>
+
+          <div class="progress">
+            <div id="bar"></div>
+          </div>
+
+          <p class="hint" id="count">0 من 5 خطوات</p>
+
+          <div class="checks" id="checks">
+            <label>
+              <input type="checkbox" value="1" />
+              <span>ضبط منبّه الفجر</span>
+            </label>
+
+            <label>
+              <input type="checkbox" value="2" />
+              <span>تجهيز ملابس الصلاة</span>
+            </label>
+
+            <label>
+              <input type="checkbox" value="3" />
+              <span>إبعاد الهاتف قبل النوم</span>
+            </label>
+
+            <label>
+              <input type="checkbox" value="4" />
+              <span>إنهاء المهام والاستعداد للنوم</span>
+            </label>
+
+            <label>
+              <input type="checkbox" value="5" />
+              <span>استحضار النية والدعاء</span>
+            </label>
+          </div>
+
+          <button class="light" id="reset">إعادة ضبط القائمة</button>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container footer-container">
+          <div class="footer-about">
+            <a href="./index.html" class="footer-logo">
+              <span>☾</span>
+              رجال <strong>الفجر</strong>
+            </a>
+
+            <p>
+              مبادرة تهدف إلى إحياء سنة صلاة الفجر، ونشر الوعي بأهميتها، وتشجيع
+              الشباب على الالتزام بها وبناء مجتمع إيجابي.
+            </p>
+
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">◎</a>
+              <a href="#" aria-label="YouTube">▶</a>
+              <a href="#" aria-label="TikTok">♪</a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h3>روابط سريعة</h3>
+
+            <a href="./index.html">الرئيسية</a>
+            <a href="./about.html">عن المبادرة</a>
+            <a href="./spread.html">انتشار المبادرة</a>
+            <a href="./virtues.html">فضائل الفجر</a>
+            <a href="./contact.html">تواصل معنا</a>
+          </div>
+
+          <div class="footer-links">
+            <h3>الأدوات والتحديات</h3>
+
+            <a href="./tracker.html">تحدي 40 يوم</a>
+            <a href="./morning-routine.html">روتين الصباح</a>
+            <a href="./sleep-calculator.html">حاسبة النوم</a>
+            <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+            <a href="./leaderboard.html">لوحة المتصدرين</a>
+          </div>
+
+          <div class="footer-links">
+            <h3>اكتشف المزيد</h3>
+
+            <a href="./stories.html">قصص ملهمة</a>
+            <a href="./certificate.html">الشهادات</a>
+            <a href="./faq.html">الأسئلة الشائعة</a>
+            <a href="./parents-guide.html">دليل أولياء الأمور</a>
+            <a href="./organizers-guide.html">دليل المنظمين</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="container footer-bottom-content">
+            <p>© 2026 رجال الفجر - جميع الحقوق محفوظة</p>
+            <p>معًا نحو فجر أفضل ☾</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./js/sleep-calculator.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

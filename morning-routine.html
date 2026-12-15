@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>روتين الصباح | رجال الفجر</title>
+
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+    <script src="../Men-of-Fajr/js/virtues-routine.js" defer></script>
+  </head>
+
+  <body class="morning-routine">
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="./index.html" class="logo">
+          <span class="logo-icon">☾</span>
+          رجال <span>الفجر</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="./index.html" class="nav-link active">الرئيسية</a>
+
+          <a href="./about.html" class="nav-link">عن المبادرة</a>
+
+          <a href="./spread.html" class="nav-link">انتشار المبادرة</a>
+
+          <a href="./virtues.html" class="nav-link">فضائل الفجر</a>
+
+          <a href="./tracker.html" class="nav-link">تحدي 40 يوم</a>
+
+          <div class="nav-dropdown">
+            <button
+              class="dropdown-toggle"
+              id="dropdownToggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+            >
+              المزيد
+              <span class="dropdown-arrow">⌄</span>
+            </button>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+              <a href="./morning-routine.html">روتين الصباح</a>
+              <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+              <a href="./sleep-calculator.html">حاسبة النوم</a>
+              <a href="./stories.html">قصص ملهمة</a>
+              <a href="./leaderboard.html">لوحة المتصدرين</a>
+              <a href="./certificate.html">الشهادات</a>
+              <a href="./faq.html">الأسئلة الشائعة</a>
+              <a href="./parents-guide.html">دليل أولياء الأمور</a>
+              <a href="./organizers-guide.html">دليل المنظمين</a>
+            </div>
+          </div>
+
+          <a href="./contact.html" class="nav-cta">
+            انضم إلينا
+            <span>←</span>
+          </a>
+        </nav>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="header">
+      <h2>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</h2>
+
+      <div class="subheader">
+        <h1>روتين الصباح وأذكار الفجر🌸</h1>
+
+        <h2>بداية يوم مميز... بذكر الله تعالى</h2>
+
+        <h2>فصباح مملوء بذكر الله = حياة أجمل</h2>
+      </div>
+    </div>
+
+    <!-- AZKAR -->
+    <div class="azkar">
+      <h3>💛 أذكار الفجر 📿</h3>
+
+      <div class="zekr-card">
+        <h4>🤍 الاستغفار</h4>
+        <p>أستغفر الله العظيم</p>
+        <p>100 مرة</p>
+        <button>نسخ <i class="fa-regular fa-copy"></i></button>
+      </div>
+
+      <div class="zekr-card">
+        <h4>🌿 التسبيح</h4>
+        <p>سبحان الله وبحمده سبحان الله العظيم</p>
+        <p>100 مرة</p>
+        <button>نسخ <i class="fa-regular fa-copy"></i></button>
+      </div>
+
+      <div class="zekr-card">
+        <h4>✨ التهليل</h4>
+        <p>لا إله إلا الله وحده لا شريك له</p>
+        <p>100 مرة</p>
+        <button>نسخ <i class="fa-regular fa-copy"></i></button>
+      </div>
+
+      <div class="zekr-card">
+        <h4>💛 الحوقلة</h4>
+        <p>لا حول ولا قوة الا بالله العلي العظيم</p>
+        <p>100 مرة</p>
+        <button>نسخ <i class="fa-regular fa-copy"></i></button>
+      </div>
+    </div>
+
+    <!-- TO DO LIST -->
+    <div class="checklist">
+      <h4>روتيني الصباحي 📝</h4>
+
+      <div class="task-input-area">
+        <input type="text" id="taskInput" placeholder="اكتب مهمتك هنا..." />
+
+        <button id="addTaskBtn">إضافة +</button>
+      </div>
+
+      <div id="tasksList">
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>الاستيقاظ على وقت الفجر 🌅</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>أداء صلاة الفجر في وقتها 🕌</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>قراءة أذكار الصباح 📿</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>شرب الماء 💧</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>ممارسة بعض الرياضة الخفيفة 🏃‍♀️</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+
+        <div class="task-item">
+          <input type="checkbox" />
+          <span>البدء في الدراسة 📚</span>
+          <button class="edit-btn">تعديل</button>
+          <button class="delete-btn">حذف</button>
+        </div>
+      </div>
+
+      <!-- PROGRESS -->
+      <div class="progress-card">
+        <h3>💯 معدل الإنجاز</h3>
+
+        <progress id="progressBar" value="0" max="100"></progress>
+
+        <p id="progressText">تم إنجاز 0%</p>
+      </div>
+    </div>
+
+    <!-- ELECTRONIC TASBEEH -->
+    <div class="tasbeeh">
+      <h3>📿 السبحة الإلكترونية</h3>
+
+      <p id="zekr">أستغفر الله العظيم و أتوب اليه</p>
+
+      <div class="counter">
+        <span id="count" style="color: black">0</span>
+
+        <span id="total" style="color: black">/ 100</span>
+      </div>
+
+      <button id="tasbeehBtn">+ تسبيح 🌿</button>
+
+      <button id="resetBtn">إعادة من البداية ↻</button>
+    </div>
+
+    <!-- MORNING TIPS -->
+    <div class="tips">
+      <h3>نصائح صباحية</h3>
+
+      <div>
+        <p>📖</p>
+        <p>اقرأ القرآن ولو بصفحات قليلة</p>
+      </div>
+
+      <div>
+        <p>😊</p>
+        <p>تفاءل وابتسم... تفاءلوا بالخير تجدوه</p>
+      </div>
+
+      <div>
+        <p>🛏️</p>
+        <p>رتب سريرك لبداية منظمة</p>
+      </div>
+
+      <div>
+        <p>💧</p>
+        <p>اشرب الماء باستمرار لزيادة نشاط جسمك</p>
+      </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-about">
+          <a href="./index.html" class="footer-logo">
+            <span>☾</span>
+            رجال <strong>الفجر</strong>
+          </a>
+
+          <p>
+            مبادرة تهدف إلى إحياء سنة صلاة الفجر، ونشر الوعي بأهميتها، وتشجيع
+            الشباب على الالتزام بها وبناء مجتمع إيجابي.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <a href="./index.html">الرئيسية</a>
+          <a href="./about.html">عن المبادرة</a>
+          <a href="./spread.html">انتشار المبادرة</a>
+          <a href="./virtues.html">فضائل الفجر</a>
+          <a href="./contact.html">تواصل معنا</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>الأدوات والتحديات</h3>
+
+          <a href="./tracker.html">تحدي 40 يوم</a>
+          <a href="./morning-routine.html">روتين الصباح</a>
+          <a href="./sleep-calculator.html">حاسبة النوم</a>
+          <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+          <a href="./leaderboard.html">لوحة المتصدرين</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>اكتشف المزيد</h3>
+
+          <a href="./stories.html">قصص ملهمة</a>
+          <a href="./certificate.html">الشهادات</a>
+          <a href="./faq.html">الأسئلة الشائعة</a>
+          <a href="./parents-guide.html">دليل أولياء الأمور</a>
+          <a href="./organizers-guide.html">دليل المنظمين</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+          <p>© 2026 رجال الفجر - جميع الحقوق محفوظة</p>
+
+          <p>معًا نحو فجر أفضل ☾</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="./js/app.js"></script>
+    <script src="./js/home.js"></script>
+  </body>
+</html>

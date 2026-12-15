@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>الانضمام للمبادرة وتسجيل مسجد | رجال الفجر</title>
+
+    <meta
+      name="description"
+      content="انضم إلى مبادرة رجال الفجر أو سجّل مسجدك وشارك في نشر الخير."
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+
+  <body class="contact-page">
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="./index.html" class="logo">
+          <span class="logo-icon">☾</span>
+          رجال <span>الفجر</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="./index.html" class="nav-link"> الرئيسية </a>
+
+          <a href="./about.html" class="nav-link"> عن المبادرة </a>
+
+          <a href="./spread.html" class="nav-link"> انتشار المبادرة </a>
+
+          <a href="./virtues.html" class="nav-link"> فضائل الفجر </a>
+
+          <a href="./tracker.html" class="nav-link"> تحدي 40 يوم </a>
+
+          <!-- DROPDOWN -->
+
+          <div class="nav-dropdown">
+            <button
+              class="dropdown-toggle"
+              id="dropdownToggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+            >
+              المزيد
+              <span class="dropdown-arrow">⌄</span>
+            </button>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+              <a href="./morning-routine.html">روتين الصباح</a>
+
+              <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+
+              <a href="./sleep-calculator.html">حاسبة النوم</a>
+
+              <a href="./stories.html">قصص ملهمة</a>
+
+              <a href="./leaderboard.html">لوحة المتصدرين</a>
+
+              <a href="./certificate.html">الشهادات</a>
+
+              <a href="./faq.html">الأسئلة الشائعة</a>
+
+              <a href="./parents-guide.html">دليل أولياء الأمور</a>
+
+              <a href="./organizers-guide.html">دليل المنظمين</a>
+            </div>
+          </div>
+
+          <a href="./contact.html" class="nav-cta active" aria-current="page">
+            انضم إلينا
+            <span>←</span>
+          </a>
+        </nav>
+
+        <!-- MOBILE MENU -->
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= PAGE HERO ================= -->
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="hero-tag"> التسجيل والتواصل </span>
+
+        <h1>كن جزءًا من رحلتنا ✉️</h1>
+
+        <p>
+          خطوة منك ممكن تكون بداية أثر جميل. انضم إلى مبادرة رجال الفجر أو سجّل
+          مسجدك وشاركنا في نشر الخير.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= FORM SECTION ================= -->
+
+    <section class="section">
+      <div class="container">
+        <div class="form-card">
+          <!-- FORM -->
+
+          <form id="mosque-registration-form" novalidate>
+            <!-- FORM HEADING -->
+
+            <div class="section-heading">
+              <h2>نموذج الانضمام والتسجيل</h2>
+
+              <p>املأ البيانات التالية وسنتلقى طلبك.</p>
+            </div>
+
+            <!-- FULL NAME -->
+
+            <div class="field-group">
+              <label for="full-name"> الاسم الكامل * </label>
+
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                placeholder="اكتب اسمك الكامل"
+                autocomplete="name"
+                required
+              />
+
+              <p class="field-error">
+                يرجى إدخال الاسم الكامل (3 أحرف على الأقل).
+              </p>
+            </div>
+
+            <!-- PHONE -->
+
+            <div class="field-group">
+              <label for="phone"> رقم الهاتف * </label>
+
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="مثال: 01000000000"
+                autocomplete="tel"
+                required
+              />
+
+              <p class="field-error">يرجى إدخال رقم هاتف صحيح.</p>
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="field-group">
+              <label for="email"> البريد الإلكتروني * </label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                autocomplete="email"
+                required
+              />
+
+              <p class="field-error">يرجى إدخال بريد إلكتروني صحيح.</p>
+            </div>
+
+            <!-- REQUEST TYPE -->
+
+            <div class="field-group">
+              <label for="request-type"> نوع الطلب * </label>
+
+              <select id="request-type" name="requestType" required>
+                <option value="">اختر نوع الطلب</option>
+
+                <option value="mosque-registration">تسجيل مسجد</option>
+
+                <option value="join">الانضمام إلى المبادرة</option>
+
+                <option value="inquiry">استفسار أو دعم</option>
+              </select>
+
+              <p class="field-error">يرجى اختيار نوع الطلب.</p>
+            </div>
+
+            <!-- MOSQUE NAME -->
+
+            <div class="field-group" id="mosque-name-group">
+              <label for="mosque-name">
+                اسم المسجد
+                <span>(مطلوب عند تسجيل مسجد)</span>
+              </label>
+
+              <input
+                type="text"
+                id="mosque-name"
+                name="mosqueName"
+                placeholder="اكتب اسم المسجد"
+              />
+
+              <p class="field-error">يرجى إدخال اسم المسجد.</p>
+            </div>
+
+            <!-- CITY -->
+
+            <div class="field-group" id="city-group">
+              <label for="city">
+                المدينة / المنطقة
+                <span>(مطلوب عند تسجيل مسجد)</span>
+              </label>
+
+              <input
+                type="text"
+                id="city"
+                name="city"
+                placeholder="اكتب المدينة أو المنطقة"
+              />
+
+              <p class="field-error">يرجى إدخال المدينة أو المنطقة.</p>
+            </div>
+
+            <!-- NOTES -->
+
+            <div class="field-group">
+              <label for="notes"> ملاحظات إضافية </label>
+
+              <textarea
+                id="notes"
+                name="notes"
+                rows="5"
+                placeholder="اكتب أي تفاصيل إضافية..."
+              ></textarea>
+            </div>
+
+            <!-- SUBMIT -->
+
+            <button type="submit" class="btn btn-primary submit-full">
+              إرسال الطلب
+              <span>←</span>
+            </button>
+          </form>
+
+          <!-- SUCCESS MESSAGE -->
+
+          <div
+            class="registration-success"
+            id="registration-success"
+            role="status"
+            aria-live="polite"
+          >
+            <div class="success-mark">✓</div>
+
+            <h2>تم استلام طلبك بنجاح!</h2>
+
+            <p>
+              شكرًا لتواصلك مع مبادرة رجال الفجر. نقدر مشاركتك واهتمامك بنشر
+              الخير.
+            </p>
+
+            <p id="registration-summary"></p>
+
+            <button type="button" class="btn btn-primary" id="new-request-btn">
+              تسجيل طلب جديد
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <!-- FOOTER ABOUT -->
+
+        <div class="footer-about">
+          <a href="./index.html" class="footer-logo">
+            <span>☾</span>
+
+            رجال <strong>الفجر</strong>
+          </a>
+
+          <p>
+            مبادرة تهدف إلى إحياء سنة صلاة الفجر، ونشر الوعي بأهميتها، وتشجيع
+            الشباب على الالتزام بها وبناء مجتمع إيجابي.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+
+            <a href="#" aria-label="Instagram">◎</a>
+
+            <a href="#" aria-label="YouTube">▶</a>
+
+            <a href="#" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <a href="./index.html">الرئيسية</a>
+
+          <a href="./about.html">عن المبادرة</a>
+
+          <a href="./spread.html">انتشار المبادرة</a>
+
+          <a href="./virtues.html">فضائل الفجر</a>
+
+          <a href="./contact.html">تواصل معنا</a>
+        </div>
+
+        <!-- TOOLS -->
+
+        <div class="footer-links">
+          <h3>الأدوات والتحديات</h3>
+
+          <a href="./tracker.html">تحدي 40 يوم</a>
+
+          <a href="./morning-routine.html">روتين الصباح</a>
+
+          <a href="./sleep-calculator.html">حاسبة النوم</a>
+
+          <a href="./wake-up-tips.html">نصائح للاستيقاظ</a>
+
+          <a href="./leaderboard.html">لوحة المتصدرين</a>
+        </div>
+
+        <!-- MORE LINKS -->
+
+        <div class="footer-links">
+          <h3>اكتشف المزيد</h3>
+
+          <a href="./stories.html">قصص ملهمة</a>
+
+          <a href="./certificate.html">الشهادات</a>
+
+          <a href="./faq.html">الأسئلة الشائعة</a>
+
+          <a href="./parents-guide.html">دليل أولياء الأمور</a>
+
+          <a href="./organizers-guide.html">دليل المنظمين</a>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+          <p>
+            © <span id="current-year">2026</span>
+            رجال الفجر - جميع الحقوق محفوظة
+          </p>
+
+          <p>معًا نحو فجر أفضل ☾</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="./js/app.js"></script>
+    <script src="./js/contact.js"></script>
+  </body>
+</html>

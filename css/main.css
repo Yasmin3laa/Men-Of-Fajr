@@ -1,0 +1,1929 @@
+/* =========================
+   1. SHARED COLORS
+========================= */
+
+body.virtues a,
+body.morning-routine a,
+body.wake-up a {
+  /* color: inherit; */
+  text-decoration: none;
+}
+
+body.virtues button,
+body.morning-routine button,
+body.wake-up button {
+  /* font: inherit; */
+  cursor: pointer;
+}
+
+/* =========================
+   2. PAGE BASE
+========================= */
+
+body.virtues {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #fff8f1;
+  color: #394b49;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+body.morning-routine {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  /* padding: 76px 0 0; */
+  overflow-x: hidden;
+  background: #fff8f1;
+  color: #394b49;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+body.wake-up {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  /* padding-top: 76px; */
+  overflow-x: hidden;
+  background: #fff8f1;
+  color: #1d4d5b;
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  line-height: 1.8;
+}
+
+body.virtues .container,
+body.morning-routine .container,
+body.wake-up .container {
+  width: 95%;
+  margin-inline: auto;
+}
+
+/* =========================================================
+   3. SHARED NAVBAR
+   Same navbar on all three pages
+========================================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 76px;
+  background: rgba(255, 248, 241, 0.97);
+  border-bottom: 1px solid #f1d2b6;
+  box-shadow: 0 3px 16px rgba(29, 77, 91, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.navbar .container {
+  width: 95%;
+  margin-inline: auto;
+}
+
+.nav-container {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  color: #fff8f1;
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logo-icon,
+.logo > span:last-child {
+  color: #b99b70;
+}
+
+.logo-icon {
+  font-size: 27px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+  margin-inline-start: auto;
+}
+
+.nav-link,
+.dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 7px 3px;
+  border: 0;
+  background: transparent;
+  color: #394b49;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.dropdown-toggle:hover {
+  color: #286477;
+}
+
+.nav-link.active {
+  position: relative;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  gap: 6px;
+}
+
+.dropdown-arrow {
+  color: #286477;
+  font-size: 18px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 1010;
+  display: none;
+  width: 220px;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding: 9px;
+  background: #fff8f1;
+  border: 1px solid #f1d2b6;
+  border-radius: 13px;
+  box-shadow: 0 8px 26px rgba(29, 77, 91, 0.12);
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu,
+.dropdown-menu.show {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #394b49;
+  font-size: 14px;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a.active {
+  background: #f8ebdd;
+  color: #1d4d5b;
+}
+
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 10px;
+  background: #286477;
+  color: #fff8f1;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.nav-cta:hover {
+  background: #1d4d5b;
+  transform: translateY(-2px);
+}
+
+.menu-btn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #f1d2b6;
+  border-radius: 9px;
+  background: #fff8f1;
+  color: #1d4d5b;
+  font-size: 23px;
+}
+/* =========================================================
+   4. SHARED FOOTER
+   Same dark petrol footer on all three pages
+========================================================= */
+
+.footer {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 42px;
+  background: #1d4d5b;
+  color: #fff8f1;
+}
+
+.footer .container {
+  width: 95%;
+  margin-inline: auto;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 13px;
+  color: #fff8f1;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.footer-logo span,
+.footer-logo strong {
+  color: #b99b70;
+}
+
+.footer-about > p {
+  max-width: 380px;
+  margin: 0 0 18px;
+  color: #f1d2b6;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-social {
+  display: flex;
+  gap: 9px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  color: #fff8f1;
+  font-weight: 700;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.footer-social a:hover {
+  background: #b99b70;
+  color: #1d4d5b;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.footer-links h3 {
+  margin: 0 0 9px;
+  color: #f1d2b6;
+  font-size: 17px;
+}
+
+.footer-links a {
+  color: #f1d2b6;
+  font-size: 14px;
+  transition:
+    color 0.2s ease,
+    padding 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #fff8f1;
+  padding-inline-start: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.footer-bottom-content p {
+  margin: 0;
+  color: #f1d2b6;
+  font-size: 13px;
+}
+
+/* =========================================================
+   5. VIRTUES PAGE
+========================================================= */
+
+body.virtues > h2,
+body.virtues > h1 {
+  width: 95%;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+body.virtues > h2:first-of-type {
+  width: fit-content;
+  max-width: 95%;
+  margin-top: 112px;
+  margin-bottom: 12px;
+  padding: 7px 22px;
+  border: 1px solid rgba(185, 155, 112, 0.35);
+  border-radius: 30px;
+  background: #f8ebdd;
+  color: #286477;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+body.virtues > h2 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  color: #77766d;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+body.virtues > h1 {
+  margin-top: 8px;
+  margin-bottom: 14px;
+  color: #1d4d5b;
+  font-size: 43px;
+  line-height: 1.45;
+  font-weight: 800;
+  text-shadow: 0 2px 12px rgba(40, 100, 119, 0.08);
+}
+
+body.virtues .twocards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 24px;
+  width: 95%;
+  margin: 28px auto 34px;
+}
+
+body.virtues .twocards > .card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 30px;
+  text-align: center;
+  background: #f8ebdd;
+  border: 1px solid #f1d2b6;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(29, 77, 91, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body.virtues .twocards > .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 13px 30px rgba(29, 77, 91, 0.13);
+}
+
+body.virtues .card .content {
+  color: #394b49;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+body.virtues .twocards .p1 {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 22px;
+  padding: 8px 23px;
+  border-radius: 30px;
+  background: #286477;
+  color: #fff8f1;
+  font-size: 19px;
+  font-weight: 800;
+  box-shadow: 0 5px 14px rgba(40, 100, 119, 0.16);
+}
+
+body.virtues .twocards .p1 i {
+  margin-inline-start: 5px;
+}
+
+body.virtues .text-box {
+  padding: 5px 7px 15px;
+}
+
+body.virtues .text-box p {
+  margin: 9px 0;
+}
+
+body.virtues .intro {
+  color: #77766d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+body.virtues .main-text {
+  margin: 14px 0;
+  color: #1d4d5b;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 2.1;
+}
+
+body.virtues .basmala {
+  color: #1d4d5b;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+body.virtues .source {
+  color: #77766d;
+  font-size: 14px;
+}
+
+body.virtues .separator {
+  width: 72%;
+  height: 1px;
+  margin: 17px auto;
+  background: #f1d2b6;
+}
+
+body.virtues .twocards .text-box button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 125px;
+  margin-top: 8px;
+  padding: 9px 17px;
+  border: 1px solid #286477;
+  border-radius: 30px;
+  background: #f8ebdd;
+  color: #1d4d5b;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+body.virtues .twocards .text-box button:hover {
+  background: #286477;
+  border-color: #286477;
+  color: white;
+  transform: translateY(-2px);
+}
+
+body.virtues .twocards .text-box button:active {
+  transform: translateY(0);
+}
+
+body.virtues .card2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 95%;
+  margin: 0 auto 34px;
+  padding: 28px;
+  border: 1px solid #f1d2b6;
+  border-radius: 22px;
+  background: #f8ebdd;
+  text-align: center;
+  box-shadow: 0 7px 22px rgba(29, 77, 91, 0.06);
+}
+
+body.virtues .card2 > p:first-child {
+  margin: 0 0 12px;
+  color: #1d4d5b;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+body.virtues .card2 > div {
+  min-width: 0;
+  padding: 17px 10px;
+  border: 1px solid rgba(185, 155, 112, 0.35);
+  border-radius: 17px;
+  background: #fffdf9;
+  box-shadow: 0 5px 15px rgba(29, 77, 91, 0.06);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body.virtues .card2 > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(29, 77, 91, 0.11);
+}
+
+body.virtues .card2 > div p {
+  margin: 4px 0;
+}
+
+body.virtues .card2 > div p:first-child {
+  color: #b99b70;
+  font-size: 28px;
+}
+
+body.virtues .card2 > div p:not(:first-child) {
+  color: #394b49;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+body.virtues .message {
+  width: 95%;
+  margin: 0 auto 25px;
+  padding: 27px 42px;
+  border: 1px solid #f1d2b6;
+  border-right: 6px solid #b99b70;
+  border-radius: 20px;
+  background: #f8ebdd;
+  box-shadow: 0 8px 26px rgba(29, 77, 91, 0.09);
+  text-align: center;
+}
+
+body.virtues .message p:first-child {
+  margin: 0 0 13px;
+  color: #1d4d5b;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+body.virtues .message p:last-child {
+  margin: 0;
+  color: #394b49;
+  font-size: 17px;
+  line-height: 2.1;
+}
+
+body.virtues .daawa {
+  width: 95%;
+  margin: 0 auto 35px;
+  padding: 17px 20px;
+  border: 1px solid rgba(185, 155, 112, 0.35);
+  border-radius: 20px;
+  background: #f8ebdd;
+  color: #1d4d5b;
+  text-align: center;
+}
+
+body.virtues .daawa p {
+  margin: 0;
+  color: #1d4d5b;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* =========================================================
+   6. MORNING ROUTINE PAGE
+========================================================= */
+
+body.morning-routine .header {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+  overflow: hidden;
+  padding: 35px 20px;
+  background-image: url("../assets/images/مسجد.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+body.morning-routine .header h2:first-child {
+  margin: 0 0 35px;
+  color: #fff8f1;
+  font-size: 22px;
+  font-weight: 700;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.22);
+}
+
+body.morning-routine .subheader h1 {
+  margin: 15px 0;
+  color: #fff8f1;
+  font-size: 48px;
+  line-height: 1.5;
+  font-weight: 800;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.22);
+}
+
+body.morning-routine .subheader h2 {
+  max-width: 760px;
+  margin: 12px auto;
+  color: #fff8f1;
+  font-size: 22px;
+  line-height: 1.8;
+  font-weight: 500;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.22);
+}
+
+body.morning-routine .azkar,
+body.morning-routine .tips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 17px;
+  width: 95%;
+  margin: 35px auto;
+  padding: 27px 22px;
+  border: 1px solid #f1d2b6;
+  border-radius: 24px;
+  background: #f8ebdd;
+  box-shadow: 0 8px 24px rgba(29, 77, 91, 0.07);
+  text-align: center;
+}
+
+body.morning-routine .azkar h3,
+body.morning-routine .tips h3 {
+  margin: 5px 0 25px;
+  color: #1d4d5b;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+body.morning-routine .zekr-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: auto;
+  min-width: 0;
+  min-height: 285px;
+  height: 100%;
+  margin: 0;
+  padding: 22px 15px;
+  overflow: hidden;
+  border: 1px solid rgba(185, 155, 112, 0.38);
+  border-radius: 20px;
+  background: #fffdf9;
+  box-shadow: 0 6px 18px rgba(29, 77, 91, 0.07);
+  text-align: center;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body.morning-routine .zekr-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 13px 27px rgba(29, 77, 91, 0.12);
+}
+
+body.morning-routine .zekr-card h4 {
+  min-height: 38px;
+  margin: 5px 0 13px;
+  color: #1d4d5b;
+  font-size: 21px;
+}
+
+body.morning-routine .zekr-card p {
+  margin: 8px 0;
+  color: #394b49;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+body.morning-routine .zekr-card p:nth-of-type(1) {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+body.morning-routine .azkar button {
+  align-self: center;
+  margin-top: 12px;
+  padding: 9px 23px;
+  border: 1px solid #286477;
+  border-radius: 30px;
+  background: #286477;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+body.morning-routine .azkar button:hover {
+  background: #1d4d5b;
+  transform: translateY(-2px);
+}
+
+body.morning-routine .azkar button:focus-visible,
+body.morning-routine button:focus-visible {
+  outline: 3px solid #286477;
+  outline-offset: 3px;
+}
+
+/* Checklist */
+
+body.morning-routine .checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 95%;
+  margin: 35px auto;
+  padding: 27px 30px;
+  border: 1px solid #f1d2b6;
+  border-radius: 24px;
+  background: #fff8f1;
+  color: #394b49;
+  box-shadow: 0 8px 24px rgba(29, 77, 91, 0.07);
+}
+
+body.morning-routine .checklist h4 {
+  width: fit-content;
+  margin: 0 auto 10px;
+  padding: 10px 28px;
+  border-radius: 30px;
+  background: #f8ebdd;
+  color: #1d4d5b;
+  font-size: 24px;
+}
+
+body.morning-routine .task-input-area {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+body.morning-routine .task-input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #f1d2b6;
+  border-radius: 10px;
+  background: white;
+  color: #1d4d5b;
+  font-size: 16px;
+  outline: none;
+}
+
+body.morning-routine .task-input-area input:focus {
+  border-color: #286477;
+  box-shadow: 0 0 5px rgba(40, 100, 119, 0.2);
+}
+
+body.morning-routine .task-input-area button {
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 30px;
+  background: #286477;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+body.morning-routine .task-input-area button:hover {
+  background: #1d4d5b;
+}
+
+body.morning-routine #tasksList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body.morning-routine .task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #f1d2b6;
+  border-radius: 15px;
+  background: #fffdf9;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+body.morning-routine .task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(29, 77, 91, 0.07);
+}
+
+body.morning-routine .task-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  accent-color: #286477;
+  cursor: pointer;
+}
+
+body.morning-routine .task-item span {
+  flex: 1;
+  color: #394b49;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+body.morning-routine .task-item.completed span {
+  color: #77766d;
+  text-decoration: line-through;
+}
+
+body.morning-routine .task-item button {
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+body.morning-routine .task-item .edit-btn,
+body.morning-routine .task-item .delete-btn {
+  background: #f8ebdd;
+  color: #1d4d5b;
+}
+
+body.morning-routine .task-item .edit-btn:hover,
+body.morning-routine .task-item .delete-btn:hover {
+  background: #f1d2b6;
+}
+
+/* Progress */
+
+body.morning-routine .checklist .progress-card {
+  margin-top: 10px;
+  padding: 20px;
+  border: 1px solid #f1d2b6;
+  border-radius: 15px;
+  background: #f8ebdd;
+  text-align: center;
+}
+
+body.morning-routine .checklist .progress-card h3 {
+  margin: 0 0 15px;
+  color: #1d4d5b;
+  font-size: 22px;
+}
+
+body.morning-routine .checklist progress {
+  width: 90%;
+  height: 20px;
+  accent-color: #286477;
+}
+
+body.morning-routine .checklist .progress-card p {
+  margin: 12px 0 0;
+  color: #394b49;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Tasbeeh */
+
+body.morning-routine .tasbeeh {
+  width: 95%;
+  margin: 35px auto;
+  padding: 27px 20px;
+  border: 1px solid #f1d2b6;
+  border-radius: 24px;
+  background: #f8ebdd;
+  color: #1d4d5b;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(29, 77, 91, 0.07);
+}
+
+body.morning-routine .tasbeeh h3 {
+  margin: 5px 0 20px;
+  font-size: 26px;
+}
+
+body.morning-routine .tasbeeh > p {
+  margin: 15px 0;
+  color: #394b49;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+body.morning-routine .tasbeeh .counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 125px;
+  height: 125px;
+  margin: 20px auto;
+  border: 5px solid #286477;
+  border-radius: 50%;
+  background: #fff8f1;
+  box-shadow: 0 7px 18px rgba(29, 77, 91, 0.1);
+}
+
+body.morning-routine .tasbeeh .counter span {
+  color: #1d4d5b;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+body.morning-routine .tasbeeh button {
+  margin: 7px;
+  padding: 11px 22px;
+  border: 1px solid #286477;
+  border-radius: 30px;
+  background: #286477;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+body.morning-routine .tasbeeh button:hover {
+  background: #1d4d5b;
+  transform: translateY(-2px);
+}
+
+body.morning-routine .tasbeeh #resetBtn {
+  background: #fff8f1;
+  color: #1d4d5b;
+}
+
+body.morning-routine .tasbeeh #resetBtn:hover {
+  background: #f8ebdd;
+}
+
+/* Tips */
+
+body.morning-routine .tips h3 {
+  margin: 0 0 10px;
+  padding: 12px;
+  border-radius: 15px;
+  background: #286477;
+  color: #fff8f1;
+  text-align: center;
+  font-size: 25px;
+}
+
+body.morning-routine .tips > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  min-width: 0;
+  min-height: 190px;
+  height: 100%;
+  padding: 20px 15px;
+  border: 1px solid rgba(185, 155, 112, 0.38);
+  border-radius: 19px;
+  background: #fffdf9;
+  color: #394b49;
+  text-align: center;
+  box-shadow: 0 6px 17px rgba(29, 77, 91, 0.07);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body.morning-routine .tips > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(29, 77, 91, 0.11);
+}
+
+body.morning-routine .tips > div p:first-child {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+body.morning-routine .tips > div p {
+  margin: 5px 0;
+  padding: 5px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   7. WAKE-UP TIPS PAGE
+========================================================= */
+
+body.wake-up .container {
+  width: 92%;
+  margin-inline: auto;
+}
+
+/* Hero */
+
+body.wake-up .header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 440px;
+  padding: 80px 20px;
+  background: url("../assets/images/مسجد2.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+body.wake-up .hero-content {
+  max-width: 800px;
+  color: white;
+}
+
+body.wake-up .hero-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 20px;
+  border: 1px solid rgba(255, 250, 242, 0.35);
+  border-radius: 30px;
+  background: rgba(255, 250, 242, 0.15);
+  color: #f1d2b6;
+  font-size: 14px;
+}
+
+body.wake-up .hero-content h1 {
+  margin: 0 0 15px;
+  color: #fff8f1;
+  font-size: 48px;
+  line-height: 1.5;
+}
+
+body.wake-up .hero-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: #fff8f1;
+  font-size: 17px;
+}
+
+body.wake-up .hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 25px;
+  border-radius: 30px;
+  background: #b99b70;
+  color: #1d4d5b;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+body.wake-up .hero-btn:hover {
+  background: #fff8f1;
+  transform: translateY(-3px);
+}
+
+/* General sections */
+
+body.wake-up .tips-section,
+body.wake-up .reasons-section,
+body.wake-up .steps-section {
+  padding: 75px 0;
+}
+
+body.wake-up .section-heading {
+  width: 90%;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+body.wake-up .section-label {
+  display: inline-block;
+  padding: 5px 17px;
+  border-radius: 25px;
+  background: #f1d2b6;
+  color: #394b49;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+body.wake-up .section-heading h2 {
+  margin: 12px 0 8px;
+  color: #1d4d5b;
+  font-size: 30px;
+}
+
+body.wake-up .section-heading p {
+  margin: 0;
+  color: #77766d;
+  font-size: 15px;
+}
+
+/* Tips cards */
+
+body.wake-up .tips-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 22px;
+  width: 92%;
+  margin: auto;
+}
+
+body.wake-up .tip-card {
+  min-height: 245px;
+  padding: 28px 23px;
+  border: 1px solid #f1d2b6;
+  border-radius: 18px;
+  background: #fff8f1;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(29, 77, 91, 0.05);
+  transition: 0.3s;
+}
+
+body.wake-up .tip-card:hover {
+  transform: translateY(-7px);
+  border-color: #b99b70;
+  box-shadow: 0 12px 28px rgba(29, 77, 91, 0.11);
+}
+
+body.wake-up .card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #f1d2b6;
+  color: #394b49;
+  font-size: 25px;
+}
+
+body.wake-up .tip-card h3 {
+  margin: 8px 0;
+  color: #1d4d5b;
+  font-size: 19px;
+}
+
+body.wake-up .tip-card p {
+  margin: 0;
+  color: #77766d;
+  font-size: 14px;
+}
+
+/* Reasons cards */
+
+body.wake-up .reasons-section {
+  background: #f8ebdd;
+}
+
+body.wake-up .reasons-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 20px;
+  width: 92%;
+  margin: auto;
+}
+
+body.wake-up .reason-card {
+  min-height: 225px;
+  padding: 30px 20px;
+  border: 1px solid #f1d2b6;
+  border-radius: 18px;
+  background: #fff8f1;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(29, 77, 91, 0.05);
+  transition: 0.3s;
+}
+
+body.wake-up .reason-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(29, 77, 91, 0.1);
+}
+
+body.wake-up .reason-card > i {
+  margin-bottom: 12px;
+  color: #b99b70;
+  font-size: 30px;
+}
+
+body.wake-up .reason-card h3 {
+  margin: 8px 0;
+  color: #1d4d5b;
+  font-size: 18px;
+}
+
+body.wake-up .reason-card p {
+  margin: 0;
+  color: #77766d;
+  font-size: 14px;
+}
+
+/* Before and after */
+
+body.wake-up .steps-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 25px;
+  width: 92%;
+  margin: auto;
+}
+
+body.wake-up .steps-card {
+  padding: 30px;
+  border: 1px solid #f1d2b6;
+  border-radius: 20px;
+  background: #fff8f1;
+  box-shadow: 0 7px 22px rgba(29, 77, 91, 0.06);
+}
+
+body.wake-up .steps-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1d2b6;
+}
+
+body.wake-up .steps-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: #f1d2b6;
+  color: #394b49;
+  font-size: 23px;
+}
+
+body.wake-up .steps-title h3 {
+  margin: 0;
+  color: #1d4d5b;
+  font-size: 21px;
+}
+
+body.wake-up .steps-title p {
+  margin: 3px 0 0;
+  color: #77766d;
+  font-size: 13px;
+}
+
+body.wake-up .steps-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.wake-up .steps-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid #f8ebdd;
+  color: #394b49;
+  font-size: 15px;
+}
+
+body.wake-up .steps-card li:last-child {
+  border-bottom: 0;
+}
+
+body.wake-up .steps-card li i {
+  margin-top: 7px;
+  color: #b99b70;
+}
+
+/* Final advice */
+
+body.wake-up .end-section {
+  width: 92%;
+  margin: 0 auto;
+  padding: 20px 0 75px;
+}
+
+body.wake-up .remember {
+  margin-bottom: 22px;
+  padding: 40px 30px;
+  border: 1px solid #f1d2b6;
+  border-radius: 22px;
+  background: #f1d2b6;
+  text-align: center;
+}
+
+body.wake-up .remember-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: #fff8f1;
+  color: #394b49;
+  font-size: 25px;
+}
+
+body.wake-up .remember h2 {
+  margin: 8px 0;
+  color: #1d4d5b;
+  font-size: 25px;
+}
+
+body.wake-up .remember p {
+  max-width: 750px;
+  margin: auto;
+  color: #394b49;
+  font-size: 16px;
+}
+
+body.wake-up .last-advice {
+  padding: 35px 25px;
+  border: 1px solid #f1d2b6;
+  border-radius: 20px;
+  background: #fff8f1;
+  text-align: center;
+}
+
+body.wake-up .last-advice > i {
+  color: #b99b70;
+  font-size: 28px;
+}
+
+body.wake-up .last-advice h3 {
+  margin: 10px 0;
+  color: #1d4d5b;
+  font-size: 23px;
+}
+
+body.wake-up .last-advice p {
+  margin: 0;
+  color: #77766d;
+}
+
+/* =========================================================
+   8. RESPONSIVE DESIGN
+========================================================= */
+
+/* Simple Flexbox widths instead of Grid */
+.footer-container > * {
+  flex: 1 1 180px;
+}
+.footer-container > .footer-about {
+  flex: 1.5 1 240px;
+}
+body.virtues .twocards > .card {
+  flex: 1 1 320px;
+}
+body.virtues .card2 > p:first-child {
+  flex: 1 1 100%;
+}
+body.virtues .card2 > div {
+  flex: 1 1 130px;
+}
+body.morning-routine .azkar h3,
+body.morning-routine .tips h3 {
+  flex: 1 1 100%;
+}
+body.morning-routine .zekr-card,
+body.morning-routine .tips > div {
+  flex: 1 1 190px;
+}
+body.wake-up .tip-card {
+  flex: 1 1 260px;
+}
+body.wake-up .reason-card {
+  flex: 1 1 190px;
+}
+body.wake-up .steps-card {
+  flex: 1 1 320px;
+}
+
+@media (max-width: 1050px) {
+  body.virtues .nav-links,
+  body.morning-routine .nav-links,
+  body.wake-up .nav-links {
+    gap: 10px;
+  }
+
+  .nav-link,
+  .dropdown-toggle {
+    font-size: 12px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  body.virtues .nav-cta,
+  body.morning-routine .nav-cta,
+  body.wake-up .nav-cta {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Shared mobile navbar */
+
+  body.virtues .navbar .container,
+  body.morning-routine .navbar .container,
+  body.wake-up .navbar .container {
+    width: 95%;
+  }
+
+  body.virtues .navbar,
+  body.morning-routine .navbar,
+  body.wake-up .navbar,
+  body.virtues .nav-container,
+  body.morning-routine .nav-container,
+  body.wake-up .nav-container {
+    min-height: 68px;
+  }
+
+  body.virtues .menu-btn,
+  body.morning-routine .menu-btn,
+  body.wake-up .menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  body.virtues .nav-links,
+  body.morning-routine .nav-links,
+  body.wake-up .nav-links {
+    position: absolute;
+    top: 68px;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 3px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 13px 20px 18px;
+    border-top: 1px solid #f1d2b6;
+    background: #fff8f1;
+    box-shadow: 0 12px 18px rgba(29, 77, 91, 0.1);
+  }
+
+  .nav-links.active,
+  .nav-links.show,
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link,
+  .dropdown-toggle {
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  body.virtues .dropdown-menu,
+  body.morning-routine .dropdown-menu,
+  body.wake-up .dropdown-menu {
+    position: static;
+    width: 100%;
+    max-height: none;
+    margin: 3px 0 8px;
+    border-radius: 9px;
+    box-shadow: none;
+  }
+
+  body.virtues .nav-cta,
+  body.morning-routine .nav-cta,
+  body.wake-up .nav-cta {
+    align-self: flex-start;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+
+  /* Virtues */
+
+  body.virtues > h2:first-of-type {
+    margin-top: 95px;
+  }
+
+  body.virtues .twocards {
+    width: 95%;
+  }
+
+  body.virtues .card2 {
+    width: 95%;
+    padding: 18px;
+  }
+  body.virtues .message,
+  body.virtues .daawa {
+    width: 95%;
+  }
+
+  body.virtues .message p:last-child {
+    font-size: 15px;
+  }
+
+  /* Morning routine */
+
+  body.morning-routine .header {
+    min-height: 420px;
+    padding: 25px 15px;
+    background-position: center;
+  }
+
+  body.morning-routine .header h2:first-child {
+    margin-bottom: 25px;
+    font-size: 18px;
+  }
+
+  body.morning-routine .subheader h1 {
+    font-size: 29px;
+  }
+
+  body.morning-routine .subheader h2 {
+    font-size: 17px;
+  }
+
+  body.morning-routine .azkar,
+  body.morning-routine .tips {
+    width: 95%;
+    margin: 22px auto;
+    padding: 18px 12px;
+    gap: 12px;
+  }
+
+  body.morning-routine .azkar h3,
+  body.morning-routine .tips h3 {
+    font-size: 23px;
+  }
+
+  body.morning-routine .zekr-card {
+    min-height: 260px;
+    padding: 18px 12px;
+  }
+
+  body.morning-routine .checklist {
+    width: 95%;
+    margin: 22px auto;
+    padding: 18px 12px;
+  }
+
+  body.morning-routine .checklist h4 {
+    font-size: 21px;
+  }
+
+  body.morning-routine .task-input-area {
+    flex-wrap: wrap;
+  }
+
+  body.morning-routine .task-input-area input {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  body.morning-routine .task-input-area button {
+    padding: 10px 15px;
+  }
+
+  body.morning-routine .task-item {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  body.morning-routine .task-item span {
+    font-size: 15px;
+  }
+
+  body.morning-routine .task-item button {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+
+  body.morning-routine .checklist .progress-card {
+    padding: 15px 8px;
+  }
+
+  body.morning-routine .tasbeeh {
+    width: 95%;
+    padding: 20px 12px;
+  }
+
+  body.morning-routine .tasbeeh h3 {
+    font-size: 23px;
+  }
+
+  body.morning-routine .tasbeeh > p {
+    font-size: 17px;
+  }
+
+  body.morning-routine .tasbeeh button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  body.morning-routine .tips > div {
+    min-height: 155px;
+    padding: 13px 8px;
+  }
+
+  body.morning-routine .tips > div p:first-child {
+    font-size: 28px;
+  }
+
+  body.morning-routine .tips > div p {
+    font-size: 14px;
+  }
+
+  /* Wake-up */
+
+  body.wake-up .header {
+    min-height: 400px;
+    padding: 65px 20px;
+  }
+
+  body.wake-up .hero-content h1 {
+    font-size: 30px;
+  }
+
+  body.wake-up .hero-content p {
+    font-size: 15px;
+  }
+  /* Shared footer */
+
+  body.virtues .footer-container,
+  body.morning-routine .footer-container,
+  body.wake-up .footer-container {
+    gap: 25px 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  body.wake-up .tips-section,
+  body.wake-up .reasons-section,
+  body.wake-up .steps-section {
+    padding: 50px 0;
+  }
+
+  body.wake-up .section-heading h2 {
+    font-size: 24px;
+  }
+  body.wake-up .tip-card,
+  body.wake-up .reason-card {
+    min-height: auto;
+    padding: 25px 20px;
+  }
+
+  body.wake-up .steps-card {
+    padding: 22px 18px;
+  }
+
+  body.wake-up .remember {
+    padding: 30px 20px;
+  }
+
+  body.wake-up .last-advice h3 {
+    font-size: 19px;
+  }
+
+  body.wake-up .footer-container {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo {
+    font-size: 19px;
+  }
+  body.morning-routine .zekr-card {
+    min-height: 230px;
+  }
+
+  body.morning-routine .task-item {
+    gap: 7px;
+  }
+
+  body.morning-routine .task-item button {
+    padding: 6px 9px;
+  }
+  body.virtues .footer-bottom-content,
+  body.morning-routine .footer-bottom-content,
+  body.wake-up .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* =========================================================
+   10. SMALLER AND CENTERED CARDS
+   Simple adjustments for a cleaner layout
+========================================================= */
+
+/* Virtues page */
+body.virtues .twocards,
+body.virtues .card2,
+body.virtues .message,
+body.virtues .daawa {
+  width: 88%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body.virtues .twocards > .card {
+  padding: 23px 20px;
+  border-radius: 18px;
+  box-shadow: 0 5px 16px rgba(29, 77, 91, 0.08);
+}
+
+body.virtues .card2 {
+  padding: 20px;
+  gap: 13px;
+}
+
+body.virtues .card2 > div {
+  padding: 14px 9px;
+  border-radius: 14px;
+}
+
+body.virtues .message {
+  padding: 22px 28px;
+}
+
+/* Morning routine page */
+body.morning-routine .azkar,
+body.morning-routine .tips,
+body.morning-routine .checklist,
+body.morning-routine .tasbeeh {
+  width: 88%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body.morning-routine .azkar,
+body.morning-routine .tips {
+  padding: 20px 17px;
+  gap: 14px;
+  border-radius: 19px;
+}
+
+body.morning-routine .zekr-card {
+  min-height: 245px;
+  padding: 17px 12px;
+  border-radius: 16px;
+  box-shadow: 0 4px 13px rgba(29, 77, 91, 0.07);
+}
+
+body.morning-routine .checklist,
+body.morning-routine .tasbeeh {
+  padding: 22px;
+  border-radius: 19px;
+}
+
+body.morning-routine .tips > div {
+  border-radius: 15px;
+}
+
+/* Wake-up page */
+body.wake-up .tips-container,
+body.wake-up .reasons-container,
+body.wake-up .steps-container {
+  width: 88%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body.wake-up .tip-card,
+body.wake-up .reason-card,
+body.wake-up .steps-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(29, 77, 91, 0.07);
+}
+
+body.wake-up .tip-card,
+body.wake-up .reason-card {
+  min-height: 210px;
+  padding: 23px 18px;
+}
+
+body.wake-up .steps-card {
+  padding: 24px;
+}
+
+@media (max-width: 760px) {
+  body.virtues .twocards,
+  body.virtues .card2,
+  body.virtues .message,
+  body.virtues .daawa,
+  body.morning-routine .azkar,
+  body.morning-routine .tips,
+  body.morning-routine .checklist,
+  body.morning-routine .tasbeeh,
+  body.wake-up .tips-container,
+  body.wake-up .reasons-container,
+  body.wake-up .steps-container {
+    width: 92%;
+  }
+}
+
+@media (max-width: 520px) {
+  body.virtues .twocards > .card,
+  body.virtues .card2,
+  body.virtues .message,
+  body.morning-routine .azkar,
+  body.morning-routine .tips,
+  body.morning-routine .checklist,
+  body.morning-routine .tasbeeh,
+  body.wake-up .tip-card,
+  body.wake-up .reason-card,
+  body.wake-up .steps-card {
+    padding: 17px 13px;
+  }
+}
+
+/* توحيد مستوى أزرار نسخ الآية والحديث */
+body.virtues .twocards > .card {
+  display: flex;
+  flex-direction: column;
+}
+
+body.virtues .twocards .text-box {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+body.virtues .twocards .text-box button {
+  align-self: center;
+  margin-top: auto;
+}
+
+/* Responsive card widths using Flexbox */
+@media (max-width: 760px) {
+  body.virtues .twocards > .card,
+  body.wake-up .steps-card {
+    flex-basis: 100%;
+  }
+
+  body.virtues .card2 > div,
+  body.morning-routine .zekr-card,
+  body.morning-routine .tips > div,
+  body.wake-up .tip-card,
+  body.wake-up .reason-card {
+    flex-basis: 42%;
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-container > *,
+  .footer-container > .footer-about,
+  body.virtues .card2 > div,
+  body.morning-routine .zekr-card,
+  body.morning-routine .tips > div,
+  body.wake-up .tip-card,
+  body.wake-up .reason-card {
+    flex-basis: 100%;
+  }
+}
